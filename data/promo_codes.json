@@ -1,0 +1,27 @@
+{
+  "MINI1": {
+    "points": 50,
+    "max_uses": -1,
+    "uses": 0
+  },
+  "1JKLM": {
+    "points": 100,
+    "max_uses": 51,
+    "uses": 0
+  },
+  "RWTUBE": {
+    "points": 250,
+    "max_uses": 10,
+    "uses": 0
+  },
+  "INSTRW": {
+    "points": 250,
+    "max_uses": 10,
+    "uses": 0
+  },
+  "VKRAN": {
+    "points": 250,
+    "max_uses": 10,
+    "uses": 0
+  }
+}
